@@ -8,14 +8,14 @@ States: `OK` · `DEGRADED` (slow, throttled or shape-changed) · `TRIPPED` (unre
 
 | provider | state | detail |
 |---|---|---|
-| `binance` | OK | BTCUSDT 59954.64000000, 497ms |
-| `coinbase` | OK | BTC-USD 59906.62, 64ms |
-| `kraken` | OK | XBTUSD 59912.80000, 65ms |
-| `indodax` | OK | BTC/IDR 1112562000, 636ms |
-| `yahoo` | OK | BBCA.JK 6000 IDR, 93ms |
-| `sec` | OK | Apple Inc., 109ms |
-| `finnhub` | OK | AAPL 358.54, 158ms |
-| `twelvedata` | OK | AAPL 358.54001, 283ms |
-| `fred` | OK | CPIAUCSL 2026-10-01 337.476, 251ms |
+| `binance` | OK | BTCUSDT 58153.81000000, 695ms |
+| `coinbase` | OK | BTC-USD 58065.78, 72ms |
+| `kraken` | OK | XBTUSD 58090.20000, 78ms |
+| `indodax` | OK | BTC/IDR 1082236000, 357ms |
+| `yahoo` | OK | BBCA.JK 5950 IDR, 130ms |
+| `sec` | OK | Apple Inc., 81ms |
+| `finnhub` | OK | AAPL 355.18, 544ms |
+| `twelvedata` | OK | AAPL 355.18, 245ms |
+| `fred` | OK | CPIAUCSL 2026-10-01 337.476, 580ms |
 
-_Generated: 2026-11-29T15:37:57.502Z_
+_Generated: 2026-11-30T19:20:23.832Z_
